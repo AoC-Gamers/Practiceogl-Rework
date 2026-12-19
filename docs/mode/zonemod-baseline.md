@@ -23,7 +23,7 @@ El bloqueador de la rejilla de Death Toll 2 se recibe del árbol Stripper de Zon
 | Datos de mapas | [`mapinfo.txt`](../../cfg/cfgogl/pr1v1/mapinfo.txt) coincide con los datos de `zm1v1`. Incluye 218 mapas y las entradas de Dead Center 2025 con sus límites de píldoras por capítulo. |
 | Ajustes por mapa | [`mapcvars.txt`](../../cfg/cfgogl/pr1v1/mapcvars.txt) ya coincidía con los seis límites de comunes de `zm1v1`. [`shared_settings.cfg`](../../cfg/cfgogl/practiceogl/shared_settings.cfg) adopta los mismos comandos por mapa, incluidas las reglas de Tank y excepciones de spit. |
 
-PracticeOgl usa el Stripper de ZoneMod y el `cvar_tracking.cfg` de la base. El [mapa de empaquetado](../../scripts/package/package-map.json) enumera los recursos instalables y los CFG externos.
+PracticeOgl usa el Stripper de ZoneMod. Refined comprueba las ConVars de los clientes con su plugin independiente. El [mapa de empaquetado](../../scripts/package/package-map.json) enumera los recursos instalables y los CFG externos.
 
 ## Herramientas y reglas de práctica vigentes
 

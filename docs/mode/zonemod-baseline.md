@@ -5,7 +5,7 @@
 | Base | [SirPlease/L4D2-Competitive-Rework](https://github.com/SirPlease/L4D2-Competitive-Rework) |
 | Perfil de origen | `cfg/cfgogl/zm1v1` · ZoneMod **1v1 v2.9.2b**. Usa los archivos compartidos de `cfg/cfgogl/zonemod` |
 | Revisión comparada | [`85139a242fafc913add3862c7066880b0ed9b991`](https://github.com/SirPlease/L4D2-Competitive-Rework/tree/85139a242fafc913add3862c7066880b0ed9b991/cfg/cfgogl/zm1v1) |
-| Perfil de destino | `cfg/cfgogl/pr1v1` · Confogl ID `pr1v1` · PracticeOgl **v2.4.2**. Usa los archivos compartidos de `cfg/cfgogl/practiceogl` |
+| Perfil de destino | `cfg/cfgogl/practiceogl` · ID de Confogl `practiceogl` · PracticeOgl **1v1 v2.4.2** |
 
 La sincronización abarca el apagado y los mapas. Los perfiles `zm2v2`, `zm3v3` y `zonemod` 4v4 se consultaron como referencia para otros tamaños de equipo.
 
@@ -19,9 +19,9 @@ El bloqueador de la rejilla de Death Toll 2 se recibe del árbol Stripper de Zon
 
 | Área | Estado en PracticeOgl |
 | --- | --- |
-| Apagado | El [CFG compartido de apagado](../../cfg/cfgogl/practiceogl/confogl_off.cfg) desactiva ReadyUp, restaura las Cvars y ejecuta `pm_unload_plugins refresh` al final de la secuencia. Plugin Manager lo aporta la base. |
-| Datos de mapas | [`mapinfo.txt`](../../cfg/cfgogl/pr1v1/mapinfo.txt) coincide con los datos de `zm1v1`. Incluye 218 mapas y las entradas de Dead Center 2025 con sus límites de píldoras por capítulo. |
-| Ajustes por mapa | [`mapcvars.txt`](../../cfg/cfgogl/pr1v1/mapcvars.txt) ya coincidía con los seis límites de comunes de `zm1v1`. [`shared_settings.cfg`](../../cfg/cfgogl/practiceogl/shared_settings.cfg) adopta los mismos comandos por mapa, incluidas las reglas de Tank y excepciones de spit. |
+| Apagado | El [CFG de apagado](../../cfg/cfgogl/practiceogl/confogl_off.cfg) restaura las ConVars de Confogl, incluidas `l4d_ready_enabled` y `l4d_ready_cfg_name`, y ejecuta `pm_unload_plugins refresh` al final de la secuencia. Plugin Manager lo aporta la base. |
+| Datos de mapas | [`mapinfo.txt`](../../cfg/cfgogl/practiceogl/mapinfo.txt) coincide con los datos de `zm1v1`. Incluye 218 mapas y las entradas de Dead Center 2025 con sus límites de píldoras por capítulo. |
+| Ajustes por mapa | [`mapcvars.txt`](../../cfg/cfgogl/practiceogl/mapcvars.txt) ya coincidía con los seis límites de comunes de `zm1v1`. [`shared_settings.cfg`](../../cfg/cfgogl/practiceogl/shared_settings.cfg) adopta los mismos comandos por mapa, incluidas las reglas de Tank y excepciones de spit. |
 
 PracticeOgl usa el Stripper de ZoneMod. Refined comprueba las ConVars de los clientes con su plugin independiente. El [mapa de empaquetado](../../scripts/package/package-map.json) enumera los recursos instalables y los CFG externos.
 
@@ -35,7 +35,7 @@ PracticeOgl usa el Stripper de ZoneMod. Refined comprueba las ConVars de los cli
 | [`l4d_InfiniteReserveAmmo.smx`](../../addons/sourcemod/scripting/l4d_InfiniteReserveAmmo.sp) | Repone munición de reserva al disparar. |
 | [`witch_glow.smx`](../../addons/sourcemod/scripting/witch_glow.sp) | Marca con un contorno a la Witch al aparecer. El contorno se oculta cuando la alertan o se acerca un superviviente al rango configurado. |
 
-[`confogl.cfg`](../../cfg/cfgogl/pr1v1/confogl.cfg) fija en `1` los límites de las seis clases de especiales. `zm1v1` habilita Hunter y Jockey mediante esos límites. Ambos perfiles fijan la reaparición en un segundo. Las probabilidades naturales de Tank y Witch son `0` en ambos. PracticeOgl habilita los indicadores de ambos jefes en [`pr1v1.cfg`](../../cfg/cfgogl/pr1v1/pr1v1.cfg) y permite invocarlos mediante `sm_spawn`.
+[`confogl.cfg`](../../cfg/cfgogl/practiceogl/confogl.cfg) fija en `1` los límites de las seis clases de especiales. `zm1v1` habilita Hunter y Jockey mediante esos límites. Ambos perfiles fijan la reaparición en un segundo. Las probabilidades naturales de Tank y Witch son `0` en ambos. PracticeOgl habilita los indicadores de ambos jefes en [`practiceogl.cfg`](../../cfg/cfgogl/practiceogl/practiceogl.cfg) y permite invocarlos mediante `sm_spawn`.
 
 ## Pase de píldoras y adrenalina
 

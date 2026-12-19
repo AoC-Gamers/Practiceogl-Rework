@@ -34,7 +34,7 @@ del SDK y los versionados por el modo. Genera los plugins bajo
   actuales y la compilación. Pasa el mismo `RELEASE_BASENAME` a `release` y
   `validate-artifact` para usar otro nombre.
 
-Las variantes seleccionables son pr1v1. El ZIP lleva la configuración
+El único perfil seleccionable es `practiceogl` (1v1). El ZIP lleva la configuración
 del modo, plugins recompilados, fuentes, recursos seleccionados y los
 [avisos de autoría y licencia](../../NOTICES.md). El registro interno de
 compilación queda en `.build/smx/`.
@@ -48,7 +48,7 @@ Refined gestiona los controles de cliente desde `addons/sourcemod/data/cvar_trac
 `confogl_personalize.cfg` se deben verificar en el perfil del servidor.
 La base aporta `fix_pill_pass.smx`, su gamedata y la extensión SourceScramble.
 
-La variante pr1v1 usa los archivos compartidos en cfg/cfgogl/practiceogl y el árbol Stripper de ZoneMod de la base. ReadyUp y Left4DHooks se instalan con sus proveedores.
+El perfil reúne todos sus CFG en `cfg/cfgogl/practiceogl/` y usa los filtros de Stripper de ZoneMod que aporta la base. ReadyUp y Left4DHooks se instalan con sus proveedores.
 
 La validación offline cubre el contenido del paquete. Los pendientes para
 una publicación se registran en `NOTICES.md`.

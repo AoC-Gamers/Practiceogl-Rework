@@ -11,19 +11,16 @@
     }
   },
   "selectable_modes": [
-    "pr1v1"
+    "practiceogl"
   ],
   "modes": {
-    "pr1v1": [
+    "practiceogl": [
       "confogl.cfg",
       "confogl_off.cfg",
       "confogl_plugins.cfg",
       "mapcvars.txt",
       "mapinfo.txt",
-      "pr1v1.cfg"
-    ],
-    "practiceogl": [
-      "confogl_off.cfg",
+      "practiceogl.cfg",
       "shared_cvars.cfg",
       "shared_plugins.cfg",
       "shared_settings.cfg"

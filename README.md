@@ -65,14 +65,17 @@ PracticeOgl Rework es una configuración recreativa para Left 4 Dead 2, cuyo obj
 ## Configuración
 
 ### Agregar modo de juego
-Para habilitar *PracticeOgl Rework* en las votaciones del servidor, edita el archivo `addons/sourcemod/configs/matchmodes.txt` y agrega:
+Para iniciar el modo 1v1 desde la consola del servidor, ejecuta `sm_forcematch practiceogl`.
+Si actualizas una instalación anterior, sustituye `pr1v1` por `practiceogl` en el menú y en la configuración de carga automática.
+
+Si `addons/sourcemod/configs/matchmodes.txt` ya incluye `practiceogl`, conserva esa entrada. En caso contrario, añade el grupo dentro de `MatchModes` siguiendo este ejemplo.
 
 ```plaintext
 "MatchModes"
 {
     "PracticeOgl Rework Configs"
     {
-        "pr1v1"
+        "practiceogl"
         {
             "name" "1v1 PracticeOgl"
         }

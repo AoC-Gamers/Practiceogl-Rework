@@ -2,7 +2,7 @@
 
 | Componente | Procedencia y licencia documentada |
 |---|---|
-| `cfg/cfgogl/pr1v1/` y `cfg/cfgogl/practiceogl/` | Adaptación de Lechuga de ZoneMod. Las cabeceras declaran CC BY-SA 3.0 y acreditan a Jahze, ProdigySim, Vintik, CanadaRox, Blade, Tabun, Sir, zeon y Epilimic. La adopción de la base se registra en `21109eb` y `9466f53`. `mapcvars.txt` coincide con el de `zm1v1` en la base revisada. |
+| `cfg/cfgogl/practiceogl/` | Adaptación de Lechuga de ZoneMod. Las cabeceras declaran CC BY-SA 3.0 y acreditan a Jahze, ProdigySim, Vintik, CanadaRox, Blade, Tabun, Sir, zeon y Epilimic. La adopción de la base se registra en `21109eb` y `9466f53`. `mapcvars.txt` coincide con el de `zm1v1` en la base revisada. |
 | `practiceogl.sp` y sus traducciones | Lechuga, revisión local `4b20f02` para el plugin. El código y las traducciones de autoría propia del plugin se ofrecen bajo AGPL-3.0-only. El texto completo está en [LICENSE](LICENSE). |
 | `l4d2_zcs.sp` y `gamedata/l4d2_zcs.txt` | Zombie Character Select 0.9.7 de XBetaAlpha, basado en el trabajo de Crimson_Fox. Fuente GPLv3 con excepción de enlace de AlliedModders conservada en su cabecera. La gamedata acompaña al plugin y consta en el historial desde `bdd1010`. |
 | `l4d2_thirdperson.sp` | Survivor Thirdperson de Silvers/SilverShot, GPLv3 o posterior según cabecera. |

@@ -17,8 +17,8 @@ Consulta [el índice de documentación](docs/README.md) y
    Compara esa revisión con la candidata en `cfg/cfgogl/zm1v1`. Sigue los
    `exec` hasta los CFG compartidos de `zonemod` y revisa los cambios en
    Plugin Manager, la validación de clientes y Stripper.
-2. Compara la nueva base con `pr1v1` y los CFG compartidos de
-   `practiceogl`. Aplica los cambios acordados y conserva las herramientas
+2. Compara la nueva base con los CFG del perfil 1v1 en
+   `cfg/cfgogl/practiceogl/`. Aplica los cambios acordados y conserva las herramientas
    y reglas de práctica. Revisa los límites por mapa, el orden de carga y la
    descarga de plugins. Ajusta el mapa de producto si cambian los recursos
    instalables o sus referencias externas.

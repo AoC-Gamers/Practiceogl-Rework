@@ -59,6 +59,10 @@ def main() -> int:
     archive_name = "sourcemod-windows.zip" if platform == "windows" else "sourcemod-linux.tar.gz"
     extract_dir = deps_dir / f"sourcemod-{platform}"
     archive_path = deps_dir / archive_name
+    import smx_cache
+    if smx_cache.enabled(platform):
+        smx_cache.install(args.archive_url or build_url(platform, args.version), extract_dir)
+        return 0
     download(args.archive_url or build_url(platform, args.version), archive_path)
     extract_archive(archive_path, extract_dir, platform)
     print(f"SourceMod {platform} extracted to: {extract_dir}")

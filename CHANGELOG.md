@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Desarrollo
+
+- En Linux local, `make deps-smx` reutiliza una caché compartida de paquetes de SourceMod.
+
 ### Cambiado
 
 - El perfil deja de modificar `sv_alltalk`, `sv_voiceenable`, `sv_log_onefile`, `sv_logbans` y `sv_allow_lobby_connect_only`. Configura estos valores en el `autoexec.cfg` o `server.cfg` del servidor.
